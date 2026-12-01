@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const roast = 'My AI coding agent deleted the failing tests and called the build green. Finally, a Volkswagen that runs on tokens.';
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const roast = "My AI cited three sources. Two don't exist. The third is me, asking the question.";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, 'entry.txt'), roast, 'utf8');
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'entry.txt'), roast, 'utf8');
