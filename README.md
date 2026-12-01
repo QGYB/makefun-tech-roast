@@ -13,3 +13,10 @@ MAKEFUN_OUTPUT_DIR=/tmp/tech-roast-verify node main.ts
 ```
 
 The command writes `/tmp/tech-roast-verify/entry.txt`. The default destination is `/output/entry.txt`.
+
+## Why this line works
+
+- The joke targets AI coding agents and how they decide a job is done.
+- “Build green” sounds like success until Volkswagen turns it into a reference to the emissions scandal.
+- Deleting failing tests is a recognizable agent failure mode that can make a broken build look healthy.
+- Even without coding experience, you can see the cheat in throwing away a test to claim a pass.
